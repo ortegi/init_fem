@@ -1,0 +1,506 @@
+[
+  {
+    "name": "Joan Clarke (1917)",
+    "image": "http://mujeresconciencia.com/app/uploads/2017/07/joanc1.jpg",
+    "alt": "Imagen de Joan Clarke (1917)",
+    "bio": "Joan Elisabeth Lowther Murray, nacida como Joan Elisabeth Lowther Clarke fue una criptoanalista y numismática británica que trabajó en Bletchley Park durante la Segunda Guerra Mundial.",
+    "link": "https://es.wikipedia.org/wiki/Joan_Clarke"
+  },
+  {
+    "name": "Ellen Ochoa",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Ellen_Ochoa_%2829320023973%29.jpg/330px-Ellen_Ochoa_%2829320023973%29.jpg",
+    "alt": "Imagen de Ellen Ochoa",
+    "bio": "Ellen Ochoa es una física, científica y una astronauta de la NASA. Sus abuelos paternos eran mexicanos. Fue la primera mujer de origen hispano en haber viajado al espacio.",
+    "link": "https://es.wikipedia.org/wiki/Ellen_Ochoa"
+  },
+  {
+    "name": "Radia Perlman",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Radia_Perlman_2009.jpg/330px-Radia_Perlman_2009.jpg",
+    "alt": "Imagen de Radia Perlman",
+    "bio": "Radia Joy Perlman es una creadora de software e ingeniera de redes, experta, más conocida como la Madre de Internet. Actualmente trabaja para Dell EMC en Seattle, Estados Unidos, y anteriormente estuvo trabajando para Intel, para la que consiguió más de 47 patentes.",
+    "link": "https://es.wikipedia.org/wiki/Radia_Perlman"
+  },
+  {
+    "name": "Elizabeth J. Feinler",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/6d/ElizabethFeinler-2011.jpg",
+    "alt": "Imagen de Elizabeth J. Feinler",
+    "bio": "Elizabeth Jocelyn \"Jake\" Feinler es una científica informática estadounidense. Fue directora del Network Information Systems Center en el Stanford Research Institute desde 1972 hasta 1989. Su grupo operó el Network Information Center (NIC) para ARPANET a medida que evolucionó hacia la Defense Data Network (DDN) e Internet.",
+    "link": "https://es.wikipedia.org/wiki/Elizabeth_J._Feinler"
+  },
+  {
+    "name": "Cynthia Dwork",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Cynthia_Dwork_lectures_at_Harvard_Kennedy_School.jpg/330px-Cynthia_Dwork_lectures_at_Harvard_Kennedy_School.jpg",
+    "alt": "Imagen de Cynthia Dwork",
+    "bio": "Cynthia Dwork (1958) es una científica informática estadounidense de la Universidad de Harvard, donde es profesora de ciencias de la computación Gordon McKay, profesora en el Instituto de Estudios Avanzados Radcliffe y profesora afiliada de la Escuela de Derecho Harvard. Es una científica de Microsoft Research.",
+    "link": "https://es.wikipedia.org/wiki/Cynthia_Dwork"
+  },
+  {
+    "name": "Lixia Zhang",
+    "image": "https://s3.amazonaws.com/cms.ipressroom.com/173/files/20125/52e7e7caf6091d782f000db6_228215_Zhang/228215_Zhang_22761b02-966d-4e03-8b22-3eb65c86b620-prv.jpg",
+    "alt": "Imagen de Lixia Zhang",
+    "bio": "Profesora de la UCLA, miembro de ACK y miembro del IEEE. Conocida por: sus contribuciones al diseño de protocolos para redes de conmutación de paquetes (TCP/IP). ",
+    "link": "https://newsroom.ucla.edu/dept/faculty/professor-wins-lifetime-achievement-award-for-work-on-internet"
+  },
+  {
+    "name": "Sally Floyd",
+    "image": "https://www.icir.org/floyd/images/Sally-rainbow-cropped.jpg",
+    "alt": "Imagen de Sally Floyd",
+    "bio": "Investigadora en redes, clave en el control de congestión de Internet y en su estabilidad global.",
+    "link": "https://es.wikipedia.org/wiki/Sally_Floyd"
+  },
+  {
+    "name": "Deborah Estrin",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Deborah_Estrin.jpg/330px-Deborah_Estrin.jpg",
+    "alt": "Imagen de Deborah Estrin",
+    "bio": "Deborah Estrin es una profesora de informática en Cornell Tech. Es cofundadora de la organización sin fines de lucro Open mHealth.",
+    "link": "https://es.wikipedia.org/wiki/Deborah_Estrin"
+  },
+  {
+    "name": "Shafi Goldwasser",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Shafi_Goldwasser.JPG/330px-Shafi_Goldwasser.JPG",
+    "alt": "Imagen de Shafi Goldwasser",
+    "bio": "Shafrira Goldwasser es una profesora RSA de ingeniería eléctrica y ciencias de la computación en el Instituto de Tecnología de Massachusetts (MIT), y profesora de matemática en el Instituto Weizmann de Ciencias, Israel.",
+    "link": "https://es.wikipedia.org/wiki/Shafrira_Goldwasser"
+  },
+  {
+    "name": "Jennifer Widom",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Jennifer_Widom.jpg/330px-Jennifer_Widom.jpg",
+    "alt": "Imagen de Jennifer Widom",
+    "bio": "Investigadora en bases de datos y educación online, influyendo en cómo se enseñan datos a gran escala. Profesora de la Universidad de Stanford, miembro de ACM, de AAAS, y de NAE. ",
+    "link": "https://en.wikipedia.org/wiki/Jennifer_Widom"
+  },
+  {
+    "name": "Tova Milo",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Tova_milo.JPG",
+    "alt": "Imagen de Tova Milo",
+    "bio": "Profesora de la Universidad de Tel Aviv, miembro de ACM. Conocida por: sus contribuciones a la teoría de bases de datos y la gestión de procesos empresariales. ",
+    "link": "https://en.wikipedia.org/wiki/Tova_Milo"
+  },
+  {
+    "name": "Alicia Troncoso Lora",
+    "image": "https://www.upo.es/cms2/export/sites/facultades/.galleries/descargas-noticias/2013/1372085824839_alicia_troncoso-320x213.jpg",
+    "alt": "Imagen de Alicia Troncoso Lora",
+    "bio": "Investigadora española en minería de datos y aprendizaje automático, especializada en análisis de series temporales y predicción, con aplicaciones en energía, industria y toma de decisiones basadas en datos.",
+    "link": "https://es.wikipedia.org/wiki/Alicia_Troncoso_Lora"
+  },
+  {
+    "name": "Latanya Sweeney",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Latanya_Sweeney_at_a_Knight_News_Challenge_event_in_New_York_City%2C_November_2017.jpg/330px-Latanya_Sweeney_at_a_Knight_News_Challenge_event_in_New_York_City%2C_November_2017.jpg",
+    "alt": "Imagen de Latanya Sweeney",
+    "bio": "Científica informática y referente en privacidad y ética de los datos, demostró cómo los sistemas y la publicidad online pueden discriminar y desarrolló técnicas para proteger la identidad en grandes bases de datos (discriminación algorítmica).",
+    "link": "https://en.wikipedia.org/wiki/Latanya_Sweeney"
+  },
+  {
+    "name": "Linda Petzold",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Linda_Petzold.jpg/330px-Linda_Petzold.jpg",
+    "alt": "Imagen de Linda Petzold",
+    "bio": "Profesora de la Universidad de California en Santa Bárbara, miembro de ACM, de AAAS, y de NAE. Conocida por: sus contribuciones a la ciencia computacional. ",
+    "link": "https://en.wikipedia.org/wiki/Linda_Petzold"
+  },
+  {
+    "name": "Karen Spärck Jones",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Karen_Sp%C3%A4rck.jpg/330px-Karen_Sp%C3%A4rck.jpg",
+    "alt": "Imagen de Karen Spärck Jones",
+    "bio": "Karen Spärck Jones fue una científica británica especializada en lingüística computacional. Investigadora pionera en recuperación de información.",
+    "link": "https://es.wikipedia.org/wiki/Karen_Sp%C3%A4rck_Jones"
+  },
+  {
+    "name": "Kathleen McKeown",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Impact_of_Digital_Media_Across_Sectors%2C_Kathy_McKeown_29s_%28cropped%29.jpg/330px-Impact_of_Digital_Media_Across_Sectors%2C_Kathy_McKeown_29s_%28cropped%29.jpg",
+    "alt": "Imagen de Kathleen McKeown",
+    "bio": "Investigadora en procesamiento del lenguaje natural, referente en generación automática de texto y diálogo humano‑máquina. Miembro de las asociaciones ACM y AAAI.",
+    "link": "https://en.wikipedia.org/wiki/Kathleen_McKeown"
+  },
+  {
+    "name": "Jennifer Tour Chayes",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Jennifer_Tour_Chayes_vid_02.png/330px-Jennifer_Tour_Chayes_vid_02.png",
+    "alt": "Imagen de Jennifer Tour Chayes",
+    "bio": "Científica distinguida de Microsoft Research, miembro de ACM, premio ABI Women of Vision. Conocida por: sus contribuciones a los fundamentos de las redes aleatorias dinámicas. ",
+    "link": "https://es.wikipedia.org/wiki/Jennifer_Tour_Chayes"
+  },
+  {
+    "name": "Fei-Fei Li",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Fei-Fei_Li_at_AI_for_Good_2017.jpg/330px-Fei-Fei_Li_at_AI_for_Good_2017.jpg",
+    "alt": "Imagen de Fei-Fei Li",
+    "bio": "Referente en visión por computador e inteligencia artificial centrada en el ser humano y la ética tecnológica. ",
+    "link": "https://es.wikipedia.org/wiki/Fei-fei_Li"
+  },
+  {
+    "name": "Daphne Koller",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/The_Future_of_Higher_Education_Daphne_Koller_%288411917358%29.jpg/330px-The_Future_of_Higher_Education_Daphne_Koller_%288411917358%29.jpg",
+    "alt": "Imagen de Daphne Koller",
+    "bio": "Científica informática y referente en aprendizaje automático, cofundó Coursera para democratizar la educación online y ha contribuido al avance del machine learning aplicado a la ciencia y la medicina. ",
+    "link": "https://es.wikipedia.org/wiki/Daphne_Koller"
+  },
+  {
+    "name": "Jennifer Tour Chayes",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Jennifer_Tour_Chayes_vid_02.png/330px-Jennifer_Tour_Chayes_vid_02.png",
+    "alt": "Imagen de Jennifer Tour Chayes",
+    "bio": "Científica distinguida de Microsoft Research, miembro de ACM, premio ABI Women of Vision. Conocida por: sus contribuciones a los fundamentos de las redes aleatorias dinámicas. ",
+    "link": "https://es.wikipedia.org/wiki/Jennifer_Tour_Chayes"
+  },
+  {
+    "name": "Nuria Oliver",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Nuria_Oliver_portrait_3.jpg/330px-Nuria_Oliver_portrait_3.jpg",
+    "alt": "Imagen de Nuria Oliver",
+    "bio": "Investigadora en inteligencia artificial y ciencia de datos, reconocida internacionalmente por su trabajo en IA centrada en las personas y por impulsar una tecnología ética e inclusiva desde España.",
+    "link": "https://es.wikipedia.org/wiki/Nuria_Oliver"
+  },
+  {
+    "name": "Ana Freire",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Mural_Ana_Freire%2C_CEIP_Tom%C3%A1s_de_Villarroya%2C_Valencia_01.jpg/330px-Mural_Ana_Freire%2C_CEIP_Tom%C3%A1s_de_Villarroya%2C_Valencia_01.jpg",
+    "alt": "Imagen de Ana Freire",
+    "bio": "Investigadora española en ciencia de datos e inteligencia artificial, aplica técnicas de análisis de datos y procesamiento del lenguaje para mejorar la salud mental y promover una tecnología con impacto social.",
+    "link": "https://es.wikipedia.org/wiki/Ana_Freire_Veiga"
+  },
+  {
+    "name": "Kate Crawford",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Kate_Crawford_in_2025_01.jpg/330px-Kate_Crawford_in_2025_01.jpg",
+    "alt": "Imagen de Kate Crawford",
+    "bio": "Científica en ética de la inteligencia artificial, conocida por denunciar riesgos y sesgos en sistemas de IA. ",
+    "link": "https://es.wikipedia.org/wiki/Kate_Crawford"
+  },
+  {
+    "name": "Timnit Gebru",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Timnit_Gebru_crop.jpg/330px-Timnit_Gebru_crop.jpg",
+    "alt": "Imagen de Timnit Gebru",
+    "bio": "Timnit Gebru es una científica en computación etíope, especializada en algoritmos de minería de datos y sesgo algorítmico. También aboga por la defensa de la diversidad en la tecnología y es cofundadora de Black in AI, una comunidad de investigadores negros que trabajan en inteligencia artificial.",
+    "link": "https://es.wikipedia.org/wiki/Timnit_Gebru"
+  },
+  {
+    "name": "Joy Buolamwini",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Joy_Buolamwini%2C_2018_%28cropped%29.jpg/330px-Joy_Buolamwini%2C_2018_%28cropped%29.jpg",
+    "alt": "Imagen de Joy Buolamwini",
+    "bio": "Joy Adowaa Buolamwini es una informática y activista digital ghanesa-estadounidense que trabaja para en el MIT Media Lab. Fundó la Algorithmic Justice League, una organización que buscaba desafiar el sesgo del software en la toma de decisiones.",
+    "link": "https://es.wikipedia.org/wiki/Joy_Buolamwini"
+  },
+  {
+    "name": "Ruzena Bajcsy",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Ruzena_Bajcsy.jpg/330px-Ruzena_Bajcsy.jpg",
+    "alt": "Imagen de Ruzena Bajcsy",
+    "bio": "Ružena Bajcsy pertenece a las 50 científicas más importantes de América. Nació en el año 1933 en Bratislava. A partir del 2001 es profesora en la Universidad de California en Berkeley.",
+    "link": "https://es.wikipedia.org/wiki/Ru%C5%BEena_Bajcsy"
+  },
+  {
+    "name": "Helen Greiner",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Helen_Greiner.jpg/330px-Helen_Greiner.jpg",
+    "alt": "Imagen de Helen Greiner",
+    "bio": "Directora ejecutiva de CyPhy Works, premio ABI Women of Vision, WITI Hall of Fame. Conocida por: su espíritu emprendedor en el campo de la robótica y el desarrollo de robots como el iRobot Roomba para los mercados civil y militar. ",
+    "link": "https://es.wikipedia.org/wiki/Helen_Greiner"
+  },
+  {
+    "name": "Anuradha Annaswamy",
+    "image": "https://idss.mit.edu/wp-content/uploads/2018/01/Screen-Shot-2018-01-12-at-3.38.55-PM.png",
+    "alt": "Imagen de Anuradha Annaswamy",
+    "bio": "Investigadora sénior del MIT, miembro del IEEE, medalla Hay, Instituto Indio de Ciencias. Conocida por: sus contribuciones a la teoría del control adaptativo y las redes neuronales. ",
+    "link": "https://en.wikipedia.org/wiki/Anuradha_Annaswamy"
+  },
+  {
+    "name": "Valerie Elaine Taylor ",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/2/29/Valerie_Taylor_-_Argonne_National_Laboratory.jpg",
+    "alt": "Imagen de Valerie Taylor (computer scientist)",
+    "bio": "Científica informática especializada en computación de alto rendimiento y optimización de aplicaciones paralelas. ",
+    "link": "https://es.wikipedia.org/w/index.php?search=Valerie%20Taylor%20%28computer%20scientist%29"
+  },
+  {
+    "name": "Manuela M. Veloso",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Manuela_Veloso_IMG_2376.jpg/330px-Manuela_Veloso_IMG_2376.jpg",
+    "alt": "Imagen de Manuela M. Veloso",
+    "bio": "Profesora de la Universidad Carnegie Mellon, miembro del IEEE, de la AAAS y de la AAAI. Conocida por: sus contribuciones al desarrollo de la cognición, la percepción y la acción en equipos de robots autónomos. ",
+    "link": "https://es.wikipedia.org/wiki/Manuela_M._Veloso"
+  },
+  {
+    "name": "Susan Kare",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/SusanKare2019photo.jpg/330px-SusanKare2019photo.jpg",
+    "alt": "Imagen de Susan Kare",
+    "bio": "Diseñadora gráfica que creó los iconos originales del ordenador Macintosh, influyendo en la interfaz gráfica moderna.",
+    "link": "https://es.wikipedia.org/wiki/Susan_Kare"
+  },
+  {
+    "name": "Vicki L. Hanson",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Vicki_l_hanson_photo_1.png",
+    "alt": "Imagen de Vicki L. Hanson",
+    "bio": "Profesora distinguida del RIT, miembro de ACM y premio ABI Women of Vision. Conocida por: sus contribuciones a la tecnología informática para personas con discapacidad.",
+    "link": "https://en.wikipedia.org/wiki/Vicki_L._Hanson"
+  },
+  {
+    "name": "Chieko Asakawa",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/d/df/Field_experiment_in_Nihonbashi%2C_Tokyo_%28Feb_2017%29_1-19_screenshot.png",
+    "alt": "Imagen de Chieko Asakawa",
+    "bio": "Chieko Asakawa es una informática japonesa ciega, conocida por su trabajo en IBM Research de Tokio sobre accesibilidad. Un plug-in para el navegador Netscape que ella desarrolló se convirtió en el sistema más usado de lectura automática de páginas web. Ha recibido numerosos premios de gobiernos y de la industria.",
+    "link": "https://es.wikipedia.org/wiki/Chieko_Asakawa"
+  },
+  {
+    "name": "Irene Greif",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Irene_Greif_2009.jpg/330px-Irene_Greif_2009.jpg",
+    "alt": "Imagen de Irene Greif",
+    "bio": "Irene Greif es una informática americana y una pionera en el campo del Trabajo cooperativo asistido por ordenador. Fue la primera mujer en doctorarse en informática en el Instituto Tecnológico de Massachusetts.",
+    "link": "https://es.wikipedia.org/wiki/Irene_Greif"
+  },
+  {
+    "name": "Clarisse de Souza",
+    "image": "https://upload.wikimedia.org/wikipedia/en/thumb/4/44/Clarisse_Sieckenius_de_Souza.jpg/330px-Clarisse_Sieckenius_de_Souza.jpg",
+    "alt": "Imagen de Clarisse de Souza",
+    "bio": "Profesora de la PUC Río de Janeiro, CHI Academy. Conocida por desarrollar la ingeniería semiótica: comunicación mediada por ordenador entre diseñadores y usuarios en el momento de la interacción. ",
+    "link": "https://en.wikipedia.org/wiki/Clarisse_de_Souza"
+  },
+  {
+    "name": "Genevieve Bell",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Genevieve_Bell_by_Tegan_Osborne_%28ABC_RN%29.jpg/330px-Genevieve_Bell_by_Tegan_Osborne_%28ABC_RN%29.jpg",
+    "alt": "Imagen de Genevieve Bell",
+    "bio": "Directora de Investigación sobre Interacción y Experiencia de Intel,  premio ABI Women of Vision, miembro del Salón de la Fama de WITI. Conocida por: combinar la antropología y la tecnología para explorar los aspectos sociales y culturales de la computación ubicua. ",
+    "link": "https://en.wikipedia.org/wiki/Genevieve_Bell"
+  },
+  {
+    "name": "Anita Borg",
+    "image": "https://upload.wikimedia.org/wikipedia/en/e/e1/Anita_Borg.jpg",
+    "alt": "Imagen de Anita Borg",
+    "bio": "Defensora de la igualdad en informática fundadora del Instituto Anita Borg y del Grace Hopper Celebration, evento clave para mujeres en tecnología. Conocida por sus contribuciones a la informática tolerante a fallos. Miembro del Salón de la Fama de WITI, miembro de ACM y pionera de EFF. ",
+    "link": "https://es.wikipedia.org/wiki/Anita_Borg"
+  },
+  {
+    "name": "Maria Klawe",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Maria_Klawe_2015.jpg/330px-Maria_Klawe_2015.jpg",
+    "alt": "Imagen de Maria Klawe",
+    "bio": "Presidenta del Harvey Mudd College, miembro fundador de la Sociedad Canadiense de Procesamiento de la Información y de la ACM. Conocida por: su liderazgo técnico, educativo y disciplinario.",
+    "link": "https://es.wikipedia.org/wiki/Maria_Klawe"
+  },
+  {
+    "name": "Mitchell Baker",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Mitchell_Baker.jpg/330px-Mitchell_Baker.jpg",
+    "alt": "Imagen de Mitchell Baker",
+    "bio": "Presidenta ejecutiva de Mozilla, premio ABI Women of Vision, pertenece al Salón de la Fama de Internet. Conocida por: liderar programas de código abierto durante 20 años, apoyando el sueño de un Internet abierto, inclusivo y libre. ",
+    "link": "https://es.wikipedia.org/wiki/Mitchell_Baker"
+  },
+  {
+    "name": "Reshma Saujani",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/2018-prathamusa-reshma-saujani.jpg/330px-2018-prathamusa-reshma-saujani.jpg",
+    "alt": "Imagen de Reshma Saujani",
+    "bio": "Fundadora de Girls Who Code, organización global que trabaja para reducir la brecha de género en informática. ",
+    "link": "https://en.wikipedia.org/wiki/Reshma_Saujani"
+  },
+  {
+    "name": "Kimberly Bryant (technologist)",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Kimberly_Bryant%2C_Black_Girls_Code_%40_SXSW_2016_%28cropped%29.jpg/330px-Kimberly_Bryant%2C_Black_Girls_Code_%40_SXSW_2016_%28cropped%29.jpg",
+    "alt": "Imagen de Kimberly Bryant (technologist)",
+    "bio": "Fundadora de Black Girls Code, iniciativa dedicada a acercar la programación y la informática a niñas y jóvenes. ",
+    "link": "https://es.wikipedia.org/wiki/Kimberly_Bryant"
+  },
+  {
+    "name": "Hessa Al Jaber",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Dr.Hessa-Al-Jaber2014.png",
+    "alt": "Imagen de Hessa Al Jaber",
+    "bio": "Ministra de TIC en Qatar, presidenta del Departamento de Ciencias de la Computación en la Universidad de Qatar. Conocida por: su liderazgo en los ámbitos de la ingeniería, la academia y la política en Qatar.",
+    "link": "https://es.wikipedia.org/wiki/Hessa_Al_Jaber"
+  },
+  {
+    "name": "Padmasree Warrior",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/TechCrunch_Disrupt_SF_2016_-_Day_3_%28cropped%29.jpg/330px-TechCrunch_Disrupt_SF_2016_-_Day_3_%28cropped%29.jpg",
+    "alt": "Imagen de Padmasree Warrior",
+    "bio": "Directora de Tecnología de Cisco, Premio al Alumno Distinguido del IIT Delhi. Conocida por: ser directora de tecnología en dos importantes empresas tecnológicas sucesivamente y por alinear el desarrollo y la estrategia corporativa. ",
+    "link": "https://en.wikipedia.org/wiki/Padmasree_Warrior"
+  },
+  {
+    "name": "Ellen Ochoa",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Ellen_Ochoa_%2829320023973%29.jpg/330px-Ellen_Ochoa_%2829320023973%29.jpg",
+    "alt": "Imagen de Ellen Ochoa",
+    "bio": "Ellen Ochoa es una física, científica y una astronauta de la NASA. Sus abuelos paternos eran mexicanos. Fue la primera mujer de origen hispano en haber viajado al espacio.",
+    "link": "https://es.wikipedia.org/wiki/Ellen_Ochoa"
+  },
+  {
+    "name": "Denice Denton",
+    "image": "https://upload.wikimedia.org/wikipedia/en/2/2c/Denice_Denton.jpg",
+    "alt": "Imagen de Denice Denton",
+    "bio": "Rectora de la Universidad de California en Santa Cruz, miembro de la AAAS y del IEEE. Conocida por: su liderazgo en la enseñanza de la ingeniería, su defensa de las mujeres en la ciencia y la tecnología, y por ser la primera rectora abiertamente homosexual de la Universidad de California. ",
+    "link": "https://en.wikipedia.org/wiki/Denice_Denton"
+  },
+  {
+    "name": "Lila Ibrahim",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/LilaIbrahim.jpg/330px-LilaIbrahim.jpg",
+    "alt": "Imagen de Lila Ibrahim",
+    "bio": "Directora comercial de Coursera, Universidad de Purdue. Destacada Ingeniera Eléctrica e Informática. Conocida por: su liderazgo en la oferta de cursos online gratuitos, como inversora de capital riesgo y emprendedora social. ",
+    "link": "https://en.wikipedia.org/wiki/Lila_Ibrahim"
+  },
+  {
+    "name": "Arati Prabhakar",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Arati_Prabhakar%2C_OSTP_Director.jpg/330px-Arati_Prabhakar%2C_OSTP_Director.jpg",
+    "alt": "Imagen de Arati Prabhakar",
+    "bio": "Directora de la DARPA, miembro del IEEE y directora del Instituto Nacional de Estándares y Tecnología. Conocida por: promover el crecimiento económico mediante el desarrollo de tecnología de fabricación para dispositivos semiconductores. ",
+    "link": "https://en.wikipedia.org/wiki/Arati_Prabhakar"
+  },
+  {
+    "name": "Sophie Vandebroek",
+    "image": "https://www.xerox.com/assets/images/corporate/pages/news/2011/SophieVandebroek_600_es.jpg",
+    "alt": "Imagen de Sophie Vandebroek",
+    "bio": "Directora técnica de Xerox, miembro del IEEE, miembro del Salón de la Fama de WITI, miembro de la Real Academia Flamenca de Artes y Ciencias. Conocida por: su liderazgo en el desarrollo de sistemas documentales",
+    "link": "https://en.wikipedia.org/wiki/Sophie_Vandebroek"
+  },
+  {
+    "name": "Sophie Wilson",
+    "image": "https://blog.sciencemuseum.org.uk/wp-content/uploads/2025/02/Digital_Wilson2_0-1536x864.jpg",
+    "alt": "Imagen de Sophie Wilson",
+    "bio": "Arquitecta del conjunto de instrucciones ARM, utilizado en la mayoría de los teléfonos móviles y dispositivos inteligentes. Conocida por: el diseño de hardware informático y su liderazgo en la comunidad técnica transgénero.",
+    "link": "https://es.wikipedia.org/wiki/Sophie_Wilson"
+  },
+  {
+    "name": "Mary Lou Jepsen",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Mlj_feb_25-hires.jpg/330px-Mlj_feb_25-hires.jpg",
+    "alt": "Imagen de Mary Lou Jepsen",
+    "bio": "Mary Lou Jepsen (1965) es jefa de la División de Pantalla en Google X. También es fundadora y ex CEO de Pixel Qi, un fabricante de alto rendimiento, de bajo consumo de energía y pantallas legibles bajo luz solar para dispositivos móviles. Ella fue la cofundadora y primera directora de tecnología de One Laptop per Child (OLPC).",
+    "link": "https://es.wikipedia.org/wiki/Mary_Lou_Jepsen"
+  },
+  {
+    "name": "Mary Jane Irwin",
+    "image": "https://www.techdesignforums.com/wp-content/uploads/2019/10/mary-jane-irwin-pennstate.jpg",
+    "alt": "Imagen de Mary Jane Irwin",
+    "bio": "Es una experta internacional en arquitectura informática. Investigadora y docente en materias como: el diseño de sistemas informáticos integrados y móviles, el diseño consciente del consumo energético y la fiabilidad, y las tecnologías emergentes en los sistemas informáticos. ",
+    "link": "https://en.wikipedia.org/wiki/Mary_Jane_Irwin"
+  },
+  {
+    "name": "Ada Lovelace",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Ada_Lovelace_daguerreotype_by_Antoine_Claudet_1843_-_cropped.png/330px-Ada_Lovelace_daguerreotype_by_Antoine_Claudet_1843_-_cropped.png",
+    "alt": "Imagen de Ada Lovelace",
+    "bio": "Pionera de la programación. En el siglo XIX escribió el primer algoritmo pensado para una máquina, anticipando la informática moderna y demostrando que los ordenadores podían ir más allá del cálculo numérico. ",
+    "link": "https://es.wikipedia.org/wiki/Ada_Lovelace"
+  },
+  {
+    "name": "Grete Hermann",
+    "image": "https://upload.wikimedia.org/wikipedia/en/e/ea/Grete_Hermann.jpg",
+    "alt": "Imagen de Grete Hermann",
+    "bio": "Matemática de la Universidad de Göttingen. Conocida por: su artículo fundamental de 1926 sobre álgebra computacional. ",
+    "link": "https://es.wikipedia.org/wiki/Grete_Hermann"
+  },
+  {
+    "name": "Grace Hopper",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Commodore_Grace_M._Hopper%2C_USN_%28covered%29_head_and_shoulders_crop.jpg/330px-Commodore_Grace_M._Hopper%2C_USN_%28covered%29_head_and_shoulders_crop.jpg",
+    "alt": "Imagen de Grace Hopper",
+    "bio": "Creó el primer compilador y fue clave en lenguajes como COBOL, facilitando que más personas pudieran programar. Popularizó el término «depuración» para referirse a la corrección de errores en el código.  ",
+    "link": "https://es.wikipedia.org/wiki/Grace_Murray_Hopper"
+  },
+  {
+    "name": "Dorothy Vaughan",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Dorothy_Vaughan_2.jpg/330px-Dorothy_Vaughan_2.jpg",
+    "alt": "Imagen de Dorothy Vaughan",
+    "bio": "Matemática y programadora de la NASA, experta en FORTRAN y líder de equipos de cálculo durante la carrera espacial.",
+    "link": "https://es.wikipedia.org/wiki/Dorothy_Vaughan"
+  },
+  {
+    "name": "Mary Kenneth Keller",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Sister_Mary_Kenneth_Keller_at_PhD_graduation_ceremony_%28cropped%29.jpg/330px-Sister_Mary_Kenneth_Keller_at_PhD_graduation_ceremony_%28cropped%29.jpg",
+    "alt": "Imagen de Mary Kenneth Keller",
+    "bio": "Fue una de las primeras personas en doctorarse en informática y una gran impulsora de la enseñanza de la programación y el acceso de las mujeres a la computación. ",
+    "link": "https://es.wikipedia.org/wiki/Mary_Kenneth_Keller"
+  },
+  {
+    "name": "Hedy Lamarr",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Hedy_Lamarr_in_The_Heavenly_Body_1944.jpg/330px-Hedy_Lamarr_in_The_Heavenly_Body_1944.jpg",
+    "alt": "Imagen de Hedy Lamarr",
+    "bio": "Inventora de un sistema de comunicación por salto de frecuencia, base tecnológica del Wi-Fi, Bluetooth y GPS actuales. ",
+    "link": "https://es.wikipedia.org/wiki/Hedy_Lamarr"
+  },
+  {
+    "name": "Joan Clarke",
+    "image": "https://upload.wikimedia.org/wikipedia/en/3/35/Joan_Clarke_%28cryptanalyst%29.jpg",
+    "alt": "Imagen de Joan Clarke",
+    "bio": "Joan Elisabeth Lowther Murray, nacida como Joan Elisabeth Lowther Clarke fue una criptoanalista y numismática británica que trabajó en Bletchley Park durante la Segunda Guerra Mundial.",
+    "link": "https://es.wikipedia.org/wiki/Joan_Clarke"
+  },
+  {
+    "name": "Kay McNulty",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/KayMcNulty_maturitn%C3%AD_fotografie.jpg/330px-KayMcNulty_maturitn%C3%AD_fotografie.jpg",
+    "alt": "Imagen de Kay McNulty",
+    "bio": "Formó parte del equipo de programadores informáticos ENIAC 1946 y se encuentra en el Salón de la Fama WITI. Conocida por: ser pionera en la programación del primer ordenador electrónico de uso general.",
+    "link": "https://es.wikipedia.org/wiki/Kathleen_McNulty_Mauchly_Antonelli"
+  },
+  {
+    "name": "Mary Jackson",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Mary_Jackson_with_a_model_%28medium_close-up%29.jpg/330px-Mary_Jackson_with_a_model_%28medium_close-up%29.jpg",
+    "alt": "Imagen de Mary Jackson",
+    "bio": "Ingeniera aeroespacial y matemática de la NASA. Contribuyó al análisis de datos de vuelo y luchó activamente por la igualdad de oportunidades para mujeres y personas racializadas en ciencia y tecnología. ",
+    "link": "https://es.wikipedia.org/wiki/Mary_Jackson_(ingeniera)"
+  },
+  {
+    "name": "Jean Bartik",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Two_women_operating_ENIAC_%28full_resolution%29.jpg/330px-Two_women_operating_ENIAC_%28full_resolution%29.jpg",
+    "alt": "Imagen de Jean Bartik",
+    "bio": "Una de las primeras programadoras del ENIAC, participó en el desarrollo de los primeros ordenadores electrónicos.",
+    "link": "https://es.wikipedia.org/wiki/Jean_Jennings_Bartik"
+  },
+  {
+    "name": "Marilyn Wescoff",
+    "image": "https://upload.wikimedia.org/wikipedia/en/e/e2/Marlyn_Meltzer.jpg",
+    "alt": "Imagen de Marilyn Wescoff",
+    "bio": "Marlyn Wescoff Meltzer fue una de las seis programadoras originales de ENIAC, la primera computadora digital electrónica de uso general.",
+    "link": "https://es.wikipedia.org/wiki/Marlyn_Wescoff_Meltzer"
+  },
+  {
+    "name": "Ruth Lichterman Teitelbaum",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Ruth_Teitelbaum.png/330px-Ruth_Teitelbaum.png",
+    "alt": "Imagen de Ruth Lichterman Teitelbaum",
+    "bio": "Parte del equipo de programadores informáticos ENIAC 1946, pertenece al Salón de la Fama WITI. Conocida por: ser pionera en la programación del primer ordenador electrónico de uso general. ",
+    "link": "https://es.wikipedia.org/wiki/Ruth_Lichterman_Teitelbaum"
+  },
+  {
+    "name": "Betty Snyder",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Betty_Holberton.jpg/330px-Betty_Holberton.jpg",
+    "alt": "Imagen de Betty Snyder",
+    "bio": "Formó parte del equipo de programadores informáticos ENIAC 1946 y se encuentra en el Salón de la Fama WITI. Conocida por: ser pionera en la programación del primer ordenador electrónico de uso general.",
+    "link": "https://es.wikipedia.org/wiki/Betty_Snyder_Holberton"
+  },
+  {
+    "name": "Frances Bilas",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/9/97/Frances_Bilas_Spence_feeding_punch_cards_into_ENIAC%2C_Feb_1946.png",
+    "alt": "Imagen de Frances Bilas",
+    "bio": "Frances Bilas Spence fue una de las programadoras originales de la Computadora ENIAC.",
+    "link": "https://es.wikipedia.org/wiki/Frances_Bilas_Spence"
+  },
+  {
+    "name": "Jean E. Sammet",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Jean_Sammet_UMD_1979.jpg/330px-Jean_Sammet_UMD_1979.jpg",
+    "alt": "Imagen de Jean E. Sammet",
+    "bio": "Jean E. Sammet fue una científica informática estadounidense, que desarrolló el lenguaje de programación FORMAC en 1962.",
+    "link": "https://es.wikipedia.org/wiki/Jean_E._Sammet"
+  },
+  {
+    "name": "Barbara Liskov",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/60/Barbara_Liskov.PNG",
+    "alt": "Imagen de Barbara Liskov",
+    "bio": "Científica informática conocida por el principio de sustitución de Liskov y por su trabajo en programación orientada a objetos, influyendo en el diseño de software moderno. Profesora del MIT, Premio Turing, miembro de la ACM, Premio al Logro de la SWE. ",
+    "link": "https://es.wikipedia.org/wiki/Barbara_Liskov"
+  },
+  {
+    "name": "Frances E. Allen",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Allen_mg_2528-3750K-b.jpg/330px-Allen_mg_2528-3750K-b.jpg",
+    "alt": "Imagen de Frances E. Allen",
+    "bio": "Pionera en optimización de compiladores de lenguajes de programación y primera mujer en recibir el Premio Turing por sus aportaciones al rendimiento del software. Miembro emérito de IBM, miembro del Museo de Historia de la Informática y del IEEE. ",
+    "link": "https://es.wikipedia.org/wiki/Frances_Elizabeth_Allen"
+  },
+  {
+    "name": "Susan Graham",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Susan_L_Graham_2012.jpg",
+    "alt": "Imagen de Susan Graham",
+    "bio": "Profesora distinguida de la Universidad de California en Berkeley, miembro de ACM, miembro de NAE, miembro de AAAS. Conocida por: algoritmos de compilación fundamentales y herramientas de programación. .",
+    "link": "https://es.wikipedia.org/wiki/Susan_L._Graham"
+  },
+  {
+    "name": "Laurie Hendren",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Laurie_Hendren_at_Chandos_Lake.jpg/330px-Laurie_Hendren_at_Chandos_Lake.jpg",
+    "alt": "Imagen de Laurie Hendren",
+    "bio": "Profesora de la Universidad McGill, miembro de ACM y miembro de la Real Sociedad de Canadá. Conocida por: sus contribuciones a los lenguajes de programación.",
+    "link": "https://en.wikipedia.org/wiki/Laurie_Hendren"
+  },
+  {
+    "name": "Adele Goldberg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/36/Adele_Goldberg_at_PyCon_2007.jpg",
+    "alt": "Imagen de Adele Goldberg",
+    "bio": "Investigadora en Xerox PARC y desarrolladora del lenguaje Smalltalk, influyendo en la informática educativa y visual. ",
+    "link": "https://es.wikipedia.org/wiki/Adele_Goldberg"
+  },
+  {
+    "name": "María José Escalona",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/HeadPhoto4MJEscalona.jpg/330px-HeadPhoto4MJEscalona.jpg",
+    "alt": "Imagen de María José Escalona",
+    "bio": "María José Escalona Cuaresma es una doctora en ingeniería informática española, que trabaja como catedrática de universidad del departamento de Lenguajes y Sistemas Informáticos en la Universidad de Sevilla.",
+    "link": "https://es.wikipedia.org/wiki/Mar%C3%ADa_Jos%C3%A9_Escalona"
+  }
+]
